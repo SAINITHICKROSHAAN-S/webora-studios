@@ -3,18 +3,11 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "/backend/server.js"
+      "destination": "/api/index.js"
     },
     {
-      "source": "/(.*)",
-      "destination": "/frontend/dist/$1"
-    }
-  ],
-  "redirects": [
-    {
-      "source": "/",
-      "destination": "/frontend/dist/index.html",
-      "permanent": false
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
     }
   ]
 }
